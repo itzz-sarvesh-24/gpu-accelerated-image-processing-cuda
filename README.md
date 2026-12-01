@@ -132,4 +132,4 @@ By parallelizing fitness evaluation, it demonstrates the potential of GPU comput
 
 ## Author
 
-Sarvesh
+SARVESH M
